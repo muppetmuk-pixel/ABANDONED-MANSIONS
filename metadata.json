@@ -1,0 +1,6 @@
+{
+  "name": "ABANDONED MANSIONS",
+  "description": "New Zealand Gazette OSINT scraper and Maltego-style link-analysis workbench for abandoned properties, mortgagee possessions, and distressed real estate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
